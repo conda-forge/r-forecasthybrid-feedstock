@@ -3,7 +3,7 @@
 
 package:
   name: r-forecasthybrid
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: f86b1b890d99df48ee4cf4e98dbd705601713d105cbd7682df9a4cffe9868dd9
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
